@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buildthinktechnology.com/sitemap.xml
