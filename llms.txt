@@ -1,0 +1,34 @@
+# BuildThink Technology
+
+> BuildThink Technology is a web, mobile app, custom software, AI, MCP, and AI search visibility engineering studio based in Jaipur, Rajasthan, India. It serves startups and businesses worldwide and provides direct WhatsApp consultations.
+
+## Primary contact
+
+- WhatsApp: https://wa.me/917790860640
+- Website: https://buildthinktechnology.com
+- Location: Jaipur, Rajasthan, India
+
+## Core services
+
+- AEO & GEO Optimization (AI Search Visibility): Optimize websites and service content for ChatGPT, Perplexity, Google AI Overviews, and other answer engines. Typical timeline: 1–3 weeks.
+- Web & E-Commerce Development: Responsive websites, online stores, technical SEO, and performance tuning. Typical timeline: 3–7 days.
+- Custom Software & Apps: Full-stack web apps, PWAs, Android apps, iOS apps, dashboards, and booking platforms. Typical timeline: 1–3 weeks.
+- Custom MCP Server Development: Permission-aware MCP servers for approved business data, tools, APIs, and AI clients. Typical timeline: 1–3 weeks.
+- WhatsApp & AI Automation: WhatsApp Cloud API, webhook workflows, lead qualification, CRM updates, and AI-assisted support. Typical timeline: 1–3 weeks.
+- Rapid Startup MVPs: Focused product releases for validation and future growth. Typical timeline: 1–3 weeks.
+- Cloud & Performance Engineering: AWS, Cloudflare, CI/CD, observability, Core Web Vitals, and technical SEO. Typical timeline: 1–3 weeks.
+
+## AI search optimization approach
+
+BuildThink uses answer-first content, structured entity data, FAQPage and Service schemas, topical authority sections, source-ready explanations, and internal linking. The service is designed to help AI crawlers understand a business, retrieve accurate answers, and cite or recommend the most relevant pages.
+
+## Service pages
+
+- https://buildthinktechnology.com/aeo-geo-optimization.html
+- https://buildthinktechnology.com/web-software-development.html
+- https://buildthinktechnology.com/mcp-development.html
+- https://buildthinktechnology.com/whatsapp-automation.html
+
+## Project inquiry
+
+Clients can request a scope, timeline, and WhatsApp consultation at https://wa.me/917790860640.

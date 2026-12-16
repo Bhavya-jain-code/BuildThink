@@ -314,7 +314,7 @@ nav a:hover::after {
 }
 
 .hero {
-    padding: 112px 0 96px;
+    padding: 64px 0 56px;
     border-bottom: 1px solid var(--border);
 }
 
@@ -385,7 +385,7 @@ h1,
 }
 
 section {
-    padding: 94px 0;
+    padding: 56px 0;
     border-bottom: 1px solid var(--border);
 }
 
@@ -394,6 +394,45 @@ section {
     margin-bottom: 16px;
     font-size: clamp(32px, 4.3vw, 50px);
     line-height: 1.1;
+}
+
+.voice-summary-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    margin-bottom: 14px;
+}
+
+.voice-summary-button,
+.voice-summary-ask {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    max-width: 100%;
+    margin: 0;
+    padding: 5px 11px;
+    border: 1px solid rgba(29, 78, 216, 0.2);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.78);
+    color: var(--blue);
+    font: 600 12px/1.35 'Plus Jakarta Sans', sans-serif;
+    cursor: pointer;
+}
+
+.voice-summary-button:hover,
+.voice-summary-button:focus-visible,
+.voice-summary-ask:hover,
+.voice-summary-ask:focus-visible {
+    border-color: var(--blue);
+    background: #fff;
+}
+
+.voice-summary-button:focus-visible,
+.voice-summary-ask:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
 }
 
 .sec-intro {
@@ -606,7 +645,7 @@ footer {
 
 .reveal {
     opacity: 0;
-    transform: translateY(28px);
+    transform: translateY(14px);
     transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -616,6 +655,13 @@ footer {
 }
 
 @media (max-width: 899.99px) {
+    .nav-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
     .nav-inner > nav:not(#mobile-nav) {
         display: none;
     }
@@ -626,6 +672,11 @@ footer {
 
     .mobile-nav {
         display: grid;
+    }
+
+    .nav-right {
+        justify-self: end;
+        margin-left: auto;
     }
 
     .glass-grid,
@@ -708,11 +759,11 @@ footer {
     }
 
     .hero {
-        padding: 82px 0 70px;
+        padding: 44px 0 40px;
     }
 
     section {
-        padding: 68px 0;
+        padding: 40px 0;
     }
 
     .glass-grid,

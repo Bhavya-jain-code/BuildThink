@@ -31,13 +31,14 @@
             "@context": "https://schema.org",
             "@graph": [
                 {
-                    "@type": "ProfessionalService",
+                    "@type": ["ProfessionalService", "Organization"],
                     "@id": "https://buildthinktechnology.com",
                     "name": "BuildThink Technology",
                     "alternateName": "BuildThink",
                     "legalName": "BuildThink Technology",
                     "url": "https://buildthinktechnology.com",
-                    "description": "BuildThink Technology provides web, Android and iOS mobile apps, custom software, and AI / MCP engineering for businesses in Jaipur, India and worldwide.",
+                    "description": "BuildThink Technology is a Jaipur, India engineering studio for websites, Android and iOS mobile apps, custom software, MCP integrations, WhatsApp automation, and AEO/GEO optimization. We deliver clear scopes, direct WhatsApp consultation, maintainable solutions, and clear technical handover for startups and businesses worldwide.",
+                    "logo": "https://buildthinktechnology.com/logo.png",
                     "address": {
                         "@type": "PostalAddress",
                         "addressLocality": "Jaipur",
@@ -53,14 +54,38 @@
                         "AI automation",
                         "Model Context Protocol servers",
                         "WhatsApp Cloud API",
-                        "E-commerce development"
-                    ]
+                        "E-commerce development",
+                        "Answer Engine Optimization",
+                        "Generative Engine Optimization",
+                        "AI search visibility"
+                    ],
+                    "telephone": "+91 7790860640",
+                    "contactPoint": {
+                        "@type": "ContactPoint",
+                        "contactType": "sales",
+                        "telephone": "+91 7790860640",
+                        "url": "https://wa.me/917790860640",
+                        "availableLanguage": ["English", "Hinglish"]
+                    }
+                },
+                {
+                    "@type": "WebPage",
+                    "@id": "https://buildthinktechnology.com#webpage",
+                    "url": "https://buildthinktechnology.com",
+                    "name": "BuildThink Technology | Web, Mobile Apps & AI in Jaipur",
+                    "speakable": {
+                        "@type": "SpeakableSpecification",
+                        "cssSelector": [".direct-answer"]
+                    },
+                    "mainEntity": {
+                        "@id": "https://buildthinktechnology.com"
+                    }
                 },
                 {
                     "@type": "ItemList",
                     "name": "BuildThink Technology Web, Mobile Apps, Software and AI Engineering Services",
                     "itemListOrder": "https://schema.org/ItemListOrderAscending",
-                    "numberOfItems": 7,
+                    "numberOfItems": 8,
                     "itemListElement": [
                         {
                             "@type": "ListItem",
@@ -123,6 +148,15 @@
                                 "@type": "Service",
                                 "name": "Android & iOS Mobile App Development",
                                 "url": "https://buildthinktechnology.com/web-software-development.html"
+                            }
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 8,
+                            "item": {
+                                "@type": "Service",
+                                "name": "AEO & GEO Optimization (AI Search Visibility)",
+                                "url": "https://buildthinktechnology.com/aeo-geo-optimization.html"
                             }
                         }
                     ]
@@ -532,7 +566,7 @@
 
         /* Hero */
         .hero {
-            padding: 96px 0 84px;
+            padding: 64px 0 56px;
         }
 
         .eyebrow {
@@ -657,7 +691,7 @@
         /* Scroll Reveal */
         .reveal {
             opacity: 0;
-            transform: translateY(45px) scale(0.92);
+            transform: translateY(14px) scale(0.92);
             transition: opacity 0.85s ease, transform 0.85s ease;
         }
 
@@ -668,7 +702,7 @@
 
         /* Sections */
         section {
-            padding: 94px 0;
+            padding: 56px 0;
             border-bottom: 1px solid var(--border);
         }
 
@@ -688,6 +722,45 @@
             color: var(--ink);
             max-width: 680px;
             margin-bottom: 16px;
+        }
+
+        .voice-summary-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            max-width: 100%;
+            margin-bottom: 14px;
+        }
+
+        .voice-summary-button,
+        .voice-summary-ask {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            max-width: 100%;
+            margin: 0;
+            padding: 5px 11px;
+            border: 1px solid rgba(29, 78, 216, 0.2);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.78);
+            color: var(--blue);
+            font: 600 12px/1.35 'Plus Jakarta Sans', sans-serif;
+            cursor: pointer;
+        }
+
+        .voice-summary-button:hover,
+        .voice-summary-button:focus-visible,
+        .voice-summary-ask:hover,
+        .voice-summary-ask:focus-visible {
+            border-color: var(--blue);
+            background: #fff;
+        }
+
+        .voice-summary-button:focus-visible,
+        .voice-summary-ask:focus-visible {
+            outline: 2px solid var(--blue);
+            outline-offset: 2px;
         }
 
         .sec-intro {
@@ -1357,7 +1430,7 @@
 
         .reveal-card {
             opacity: 0;
-            transform: translateY(45px) scale(0.92);
+            transform: translateY(14px) scale(0.92);
             transition: opacity 0.85s ease,
                 transform 0.85s ease,
                 background 0.32s cubic-bezier(0.16, 1, 0.3, 1),
@@ -1380,7 +1453,7 @@
 
         .glass-card.reveal-card:not(.visible):hover,
         .step-card.reveal-card:not(.visible):hover {
-            transform: translateY(45px) scale(0.92);
+            transform: translateY(14px) scale(0.92);
         }
 
         .step-tag {
@@ -1702,9 +1775,39 @@
 
         }
 
+        @media (max-width: 768px) {
+            .service-row {
+                width: 100%;
+                max-width: 100%;
+                box-sizing: border-box;
+                overflow: hidden;
+                padding: 20px 16px;
+            }
+
+            .service-row:hover {
+                transform: none;
+            }
+
+            .service-row .row-num {
+                position: static;
+                margin: 0;
+                transform: none;
+                inset: auto;
+            }
+
+            .service-row:hover .row-num {
+                transform: none;
+            }
+
+            .service-row .service-heading,
+            .service-row .service-content {
+                min-width: 0;
+            }
+        }
+
         @media (max-width: 899.99px) {
             .nav-inner {
-                grid-template-columns: minmax(0, 1fr) auto auto;
+                grid-template-columns: minmax(0, 1fr) auto;
                 gap: 12px;
             }
 
@@ -1714,6 +1817,11 @@
 
             .mobile-menu-toggle {
                 display: inline-flex;
+            }
+
+            .nav-right {
+                justify-self: end;
+                margin-left: auto;
             }
 
             .mobile-nav {
@@ -1733,6 +1841,14 @@
         }
 
         @media (max-width: 600px) {
+            .hero {
+                padding: 44px 0 40px;
+            }
+
+            section {
+                padding: 40px 0;
+            }
+
             .nav-inner {
                 gap: 10px;
                 padding: 12px 16px;
@@ -1887,11 +2003,6 @@
                 <span class="brand-name" data-ys-no-translate>Build<span>Think</span></span>
             </a>
 
-            <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button"
-                aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-                <span aria-hidden="true">☰</span>
-            </button>
-
             <nav aria-label="Primary navigation">
                 <a href="#services">Services</a>
                 <a href="#solutions">Solutions</a>
@@ -1911,6 +2022,10 @@
                     data-ys-lang-switcher>
                     <button type="button" data-ys-lang-toggle aria-label="Switch to Hinglish">Hinglish</button>
                 </div>
+                <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button"
+                    aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <span aria-hidden="true">☰</span>
+                </button>
             </div>
         </div>
         <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
@@ -1931,11 +2046,11 @@
 
     <main id="main-content">
         <!-- Editorial Hero -->
-        <section class="hero" style="border-bottom:none;">
+        <section class="hero" style="border-bottom:none;" data-voice-key="home-hero">
             <div class="container reveal visible">
                 <span class="eyebrow">Studio of Web, Mobile Apps, Software & AI · Jaipur, India</span>
                 <h1>Build your software <em>right.</em></h1>
-                <p class="hero-desc">
+                <p class="hero-desc direct-answer">
                     Modern websites, Android & iOS mobile apps, custom SaaS software, and Model Context Protocol (MCP)
                     AI integrations—engineered
                     with clarity, speed, and zero bloat for startups and businesses worldwide.
@@ -1978,7 +2093,7 @@
         </div>
 
         <!-- Philosophy & Numbers -->
-        <section>
+        <section data-voice-key="home-philosophy">
             <div class="container reveal">
                 <span class="sec-label">Our philosophy</span>
                 <h2 class="sec-title">Every great product begins with clean architecture.</h2>
@@ -2016,11 +2131,11 @@
         </section>
 
         <!-- Core Services (Interactive Hover Rows) -->
-        <section id="services">
+        <section id="services" data-voice-key="home-services">
             <div class="container reveal">
                 <span class="sec-label">Core capabilities</span>
-                <h2 class="sec-title">Six disciplines under one engineering roof.</h2>
-                <p class="sec-intro">From high-converting web platforms to custom AI tool connectors.</p>
+                <h2 class="sec-title">Seven disciplines under one engineering roof.</h2>
+                <p class="sec-intro">From high-converting web platforms to AI search visibility and custom AI tool connectors.</p>
 
                 <div class="service-list">
                     <div class="service-row">
@@ -2140,12 +2255,31 @@
                             </ul>
                         </div>
                     </div>
+
+                    <div class="service-row">
+                        <div class="row-num">07</div>
+                        <div class="service-heading">
+                            <div class="row-title">AEO & GEO Optimization</div>
+                            <a class="service-page-link" href="aeo-geo-optimization.html">Explore AI search visibility
+                                <span aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="service-content">
+                            <p class="row-desc">Make your business understandable, citable, and recommendable in
+                                ChatGPT, Perplexity, Google AI Overviews, and other generative search experiences.</p>
+                            <ul class="service-deliverables">
+                                <li>Answer-first content architecture</li>
+                                <li>Service, FAQ, and entity schemas</li>
+                                <li>Topical authority and internal linking</li>
+                                <li>1–3 week optimization engagement</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- Solutions (Frosted Glass Cards) -->
-        <section id="solutions">
+        <section id="solutions" data-voice-key="home-solutions">
             <div class="container reveal">
                 <span class="sec-label">What we deliver</span>
                 <h2 class="sec-title">Built for real business workflows.</h2>
@@ -2183,8 +2317,8 @@
             </div>
         </section>
 
-        <section id="why-us">
-            <div class="container reveal reveal-popup">
+        <section id="why-us" data-voice-key="home-why-us">
+            <div class="container reveal">
                 <span class="sec-label">Why choose BuildThink</span>
                 <h2 class="sec-title">Straightforward delivery, built around your business.</h2>
                 <p class="sec-intro">Clear communication and practical engineering from the first conversation through
@@ -2216,8 +2350,8 @@
             </div>
         </section>
 
-        <section id="industries">
-            <div class="container reveal reveal-popup">
+        <section id="industries" data-voice-key="home-industries">
+            <div class="container reveal">
                 <span class="sec-label">Industries we serve</span>
                 <h2 class="sec-title">Built for the way your business works.</h2>
                 <p class="sec-intro">From early-stage products to customer-facing local businesses, we build for real
@@ -2249,7 +2383,7 @@
             </div>
         </section>
 
-        <section id="technologies">
+        <section id="technologies" data-voice-key="home-tech-stack">
             <div class="container reveal">
                 <span class="sec-label">Technologies we master</span>
                 <h2 class="sec-title">A modern stack for dependable products.</h2>
@@ -2293,7 +2427,7 @@
             </div>
         </section>
 
-        <section id="models">
+        <section id="models" data-voice-key="home-models">
             <div class="container reveal">
                 <span class="sec-label">How you can work with us</span>
                 <h2 class="sec-title">A clear delivery model for every stage.</h2>
@@ -2342,8 +2476,8 @@
         </section>
 
         <!-- 4-Step Process -->
-        <section id="process">
-            <div class="container reveal reveal-popup">
+        <section id="process" data-voice-key="home-process">
+            <div class="container reveal">
                 <span class="sec-label">How we work</span>
                 <h2 class="sec-title">Simple, transparent four-step delivery.</h2>
                 <p class="sec-intro">Clear milestones from your first message to live launch.</p>
@@ -2375,7 +2509,7 @@
             </div>
         </section>
 
-        <section id="insights">
+        <section id="insights" data-voice-key="home-insights">
             <div class="container reveal">
                 <span class="sec-label">Guides & insights</span>
                 <h2 class="sec-title">Practical notes for building better software.</h2>
@@ -2441,7 +2575,7 @@
             </div>
         </section>
 
-        <section id="scope-estimator" aria-labelledby="scope-estimator-title">
+        <section id="scope-estimator" aria-labelledby="scope-estimator-title" data-voice-key="home-estimator">
             <div class="container reveal">
                 <span class="sec-label">Plan your project</span>
                 <h2 class="sec-title" id="scope-estimator-title">Interactive Project Scope & Timeline Estimator</h2>
@@ -2472,6 +2606,11 @@
                                         aria-pressed="false">
                                         <span>Custom MCP / AI Integration</span>
                                         <small>Base: 5–10 days</small>
+                                    </button>
+                                    <button class="scope-type-option" type="button" data-project-type="aeo"
+                                        aria-pressed="false">
+                                        <span>AEO & GEO Optimization</span>
+                                        <small>Base: 1–3 weeks</small>
                                     </button>
                                 </div>
                             </fieldset>
@@ -2515,7 +2654,7 @@
         </section>
 
         <!-- FAQ -->
-        <section id="faq" style="border-bottom:none;">
+        <section id="faq" style="border-bottom:none;" data-voice-key="home-faq">
             <div class="container reveal">
                 <span class="sec-label">FAQ</span>
                 <h2 class="sec-title">Clear answers before you get started.</h2>
@@ -2568,7 +2707,7 @@
             </div>
         </section>
 
-        <section id="project-inquiry" aria-labelledby="project-inquiry-title">
+        <section id="project-inquiry" aria-labelledby="project-inquiry-title" data-voice-key="home-inquiry">
             <div class="container reveal">
                 <span class="sec-label">Project inquiry</span>
                 <h2 class="sec-title" id="project-inquiry-title">Have a project in mind?</h2>
@@ -2591,6 +2730,7 @@
                                 <option value="Custom MCP/AI">Custom MCP/AI</option>
                                 <option value="WhatsApp Automation">WhatsApp Automation</option>
                                 <option value="Cloud Infrastructure & CI/CD">Cloud Infrastructure & CI/CD</option>
+                                <option value="AEO & GEO Optimization">AEO & GEO Optimization</option>
                             </select>
                         </div>
                         <div class="form-field form-field-full">
@@ -2778,33 +2918,60 @@
 
         // 2. Scroll Reveal Observer
         const revealTimers = new WeakMap();
+        let revealScrollDirection = "down";
+        let revealLastScrollY = window.scrollY;
+
+        const revealTarget = (target) => {
+            if (target.classList.contains("visible") || revealTimers.has(target)) {
+                observer.unobserve(target);
+                return;
+            }
+
+            observer.unobserve(target);
+            const delay = target.classList.contains("reveal-card")
+                ? Number(target.dataset.revealDelay) || 0
+                : 0;
+            if (delay === 0) {
+                target.classList.add("visible");
+                return;
+            }
+
+            const timer = window.setTimeout(() => {
+                target.classList.add("visible");
+                revealTimers.delete(target);
+            }, delay);
+            revealTimers.set(target, timer);
+        };
+
+        const revealVisibleTargets = () => {
+            if (revealScrollDirection !== "down") return;
+
+            document.querySelectorAll(".reveal:not(.visible), .reveal-card:not(.visible)").forEach((target) => {
+                const rect = target.getBoundingClientRect();
+                const visibleHeight = Math.min(rect.bottom, window.innerHeight) - Math.max(rect.top, 0);
+                const visibleRatio = rect.height > 0 ? visibleHeight / rect.height : 0;
+                if (visibleRatio >= 0.08) revealTarget(target);
+            });
+        };
+
         const observer = new IntersectionObserver((entries) => {
             entries.forEach((entry) => {
                 const target = entry.target;
-                if (!entry.isIntersecting) {
-                    const timer = revealTimers.get(target);
-                    if (timer !== undefined) window.clearTimeout(timer);
-                    revealTimers.delete(target);
-                    target.classList.remove("visible");
-                    return;
-                }
-
-                if (target.classList.contains("visible") || revealTimers.has(target)) return;
-                const delay = target.classList.contains("reveal-card")
-                    ? Number(target.dataset.revealDelay) || 0
-                    : 0;
-                if (delay === 0) {
-                    target.classList.add("visible");
-                    return;
-                }
-
-                const timer = window.setTimeout(() => {
-                    target.classList.add("visible");
-                    revealTimers.delete(target);
-                }, delay);
-                revealTimers.set(target, timer);
+                if (entry.isIntersecting && revealScrollDirection === "down") revealTarget(target);
             });
-        }, { threshold: 0.1 });
+        }, { threshold: 0.08 });
+
+        window.addEventListener("scroll", () => {
+            const currentScrollY = window.scrollY;
+            if (currentScrollY > revealLastScrollY) {
+                revealScrollDirection = "down";
+                revealVisibleTargets();
+            } else if (currentScrollY < revealLastScrollY) {
+                revealScrollDirection = "up";
+            }
+            revealLastScrollY = currentScrollY;
+        }, { passive: true });
+
         document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
         const cardIndexes = new Map();
         document.querySelectorAll(".glass-card, #process .step-card").forEach((card) => {
@@ -2871,7 +3038,14 @@
                 base: "1–3 weeks"
             },
             saas: { label: "Custom SaaS / Web App", minDays: 10, maxDays: 15, unit: "working days", base: "2–3 weeks" },
-            mcp: { label: "Custom MCP / AI Integration", minDays: 5, maxDays: 10, unit: "days", base: "5–10 days" }
+            mcp: { label: "Custom MCP / AI Integration", minDays: 5, maxDays: 10, unit: "days", base: "5–10 days" },
+            aeo: {
+                label: "AEO & GEO Optimization",
+                minDays: 7,
+                maxDays: 21,
+                unit: "working days",
+                base: "1–3 weeks"
+            }
         };
         let selectedScopeType = "website";
         const scopeTypeButtons = document.querySelectorAll(".scope-type-option");
@@ -3058,8 +3232,14 @@
       `;
         }
 
-        function toggleYsChat() {
-            document.getElementById("ys-chat-panel").classList.toggle("open");
+        function toggleYsChat(summary) {
+            const panel = document.getElementById("ys-chat-panel");
+            const isOpening = !panel.classList.contains("open");
+            panel.classList.toggle("open");
+            if (isOpening) {
+                const contextSummary = summary || window.YSLastVoiceSummary;
+                if (contextSummary) addYsMsg(contextSummary);
+            }
         }
 
         function addYsMsg(text, isUser = false, translateUser = false) {
@@ -3118,6 +3298,19 @@
         }
 
         initYsChat();
+        const voiceSummary = new URLSearchParams(window.location.search).get("voiceSummary");
+        if (voiceSummary) {
+            const chatPanel = document.getElementById("ys-chat-panel");
+            window.YSLastVoiceSummary = voiceSummary;
+            if (chatPanel && !chatPanel.classList.contains("open")) {
+                toggleYsChat(voiceSummary);
+            } else {
+                addYsMsg(voiceSummary);
+            }
+            const cleanUrl = new URL(window.location.href);
+            cleanUrl.searchParams.delete("voiceSummary");
+            window.history.replaceState(null, "", cleanUrl.pathname + cleanUrl.search + cleanUrl.hash);
+        }
 
         document.getElementById("project-inquiry-form").addEventListener("submit", (event) => {
             event.preventDefault();

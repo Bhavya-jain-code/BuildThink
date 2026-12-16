@@ -36,13 +36,14 @@
             "@context": "https://schema.org",
             "@graph": [
                 {
-                    "@type": "ProfessionalService",
+                    "@type": ["ProfessionalService", "Organization"],
                     "@id": "https://buildthinktechnology.com",
                     "name": "BuildThink Technology",
                     "alternateName": "BuildThink",
                     "legalName": "BuildThink Technology",
                     "url": "https://buildthinktechnology.com",
-                    "description": "BuildThink Technology provides web, Android and iOS mobile apps, custom software, and AI / MCP engineering for businesses in Jaipur, India and worldwide.",
+                    "description": "BuildThink Technology is a Jaipur, India engineering studio for web development, mobile apps, custom software, MCP integrations, WhatsApp automation, and AI search optimization. We provide clear scopes, direct WhatsApp consultation, maintainable engineering, and clear technical handover for startups and businesses worldwide.",
+                    "logo": "https://buildthinktechnology.com/logo.png",
                     "address": {
                         "@type": "PostalAddress",
                         "addressLocality": "Jaipur",
@@ -50,14 +51,35 @@
                         "addressCountry": "IN"
                     },
                     "areaServed": "Worldwide",
-                    "knowsAbout": ["Web development", "Android and iOS mobile app development", "Custom software", "MCP server development"]
+                    "knowsAbout": ["Web development", "Android and iOS mobile app development", "Custom software", "MCP server development"],
+                    "telephone": "+91 7790860640",
+                    "contactPoint": {
+                        "@type": "ContactPoint",
+                        "contactType": "sales",
+                        "telephone": "+91 7790860640",
+                        "url": "https://wa.me/917790860640",
+                        "availableLanguage": ["English", "Hinglish"]
+                    }
+                },
+                {
+                    "@type": "WebPage",
+                    "@id": "https://buildthinktechnology.com/mcp-development.html#webpage",
+                    "url": "https://buildthinktechnology.com/mcp-development.html",
+                    "name": "Custom MCP Server Development & AI Agent Integration",
+                    "speakable": {
+                        "@type": "SpeakableSpecification",
+                        "cssSelector": [".direct-answer"]
+                    },
+                    "mainEntity": {
+                        "@id": "https://buildthinktechnology.com/mcp-development.html#service"
+                    }
                 },
                 {
                     "@type": "Service",
                     "@id": "https://buildthinktechnology.com/mcp-development.html#service",
                     "name": "Custom MCP Server Development and AI Agent Integration",
                     "serviceType": "Custom Model Context Protocol server development and AI agent integration",
-                    "description": "BuildThink Technology builds secure custom MCP servers and AI agents in Jaipur, India, connecting approved business data, tools and APIs for global teams.",
+                    "description": "BuildThink Technology builds secure custom MCP servers and AI agents in Jaipur, India, connecting approved business data, tools, and APIs for global teams. The scoped integration defines permissions, authentication, validation, deployment, and handover so AI clients can use selected systems safely.",
                     "provider": {
                         "@id": "https://buildthinktechnology.com"
                     },
@@ -116,10 +138,6 @@
                 <img src="logo.png" alt="BuildThink logo" />
                 <span class="brand-name" data-ys-no-translate>Build<span>Think</span></span>
             </a>
-            <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button"
-                aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-                <span aria-hidden="true">☰</span>
-            </button>
             <nav aria-label="Main navigation">
                 <a href="index.html#services">Services</a>
                 <a href="index.html#solutions">Solutions</a>
@@ -138,6 +156,10 @@
                     data-ys-lang-switcher>
                     <button type="button" data-ys-lang-toggle aria-label="Switch to Hinglish">Hinglish</button>
                 </div>
+                <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button"
+                    aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <span aria-hidden="true">☰</span>
+                </button>
             </div>
         </div>
         <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
@@ -157,11 +179,11 @@
     </header>
 
     <main>
-        <section class="hero">
+        <section class="hero" data-voice-key="mcp-hero">
             <div class="container reveal visible">
                 <span class="eyebrow">MCP, Web & Mobile App Engineering · Jaipur, India · Global Delivery</span>
                 <h1>Custom MCP Server Development & AI Agent Integration in India</h1>
-                <p class="hero-desc">Connect AI assistants to the business data and tools your team relies on.
+                <p class="hero-desc direct-answer">Connect AI assistants to the business data and tools your team relies on.
                     BuildThink designs custom Model Context Protocol servers with clear access boundaries, tested
                     integrations, and maintainable handover.</p>
                 <div class="hero-actions">
@@ -172,7 +194,7 @@
             </div>
         </section>
 
-        <section id="use-cases">
+        <section id="use-cases" data-voice-key="mcp-use-cases">
             <div class="container reveal">
                 <span class="sec-label">What MCP engineering enables</span>
                 <h2 class="sec-title">Put your existing systems to work with AI.</h2>
@@ -201,7 +223,7 @@
             </div>
         </section>
 
-        <section id="architecture">
+        <section id="architecture" data-voice-key="mcp-architecture">
             <div class="container reveal">
                 <span class="sec-label">Security architecture</span>
                 <h2 class="sec-title">A controlled bridge between AI and your systems.</h2>
@@ -243,7 +265,7 @@
             </div>
         </section>
 
-        <section id="delivery">
+        <section id="delivery" data-voice-key="mcp-delivery">
             <div class="container reveal">
                 <span class="sec-label">How we deliver</span>
                 <h2 class="sec-title">From use case to dependable MCP integration.</h2>
@@ -269,7 +291,7 @@
             </div>
         </section>
 
-        <section id="mcp-faq">
+        <section id="mcp-faq" data-voice-key="mcp-faq">
             <div class="container reveal">
                 <span class="sec-label">MCP development FAQ</span>
                 <h2 class="sec-title">Questions about custom MCP servers.</h2>
@@ -299,7 +321,7 @@
             </div>
         </section>
 
-        <section>
+        <section data-voice-key="mcp-cta">
             <div class="container reveal">
                 <div class="cta-panel">
                     <div>

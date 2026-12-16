@@ -89,11 +89,45 @@
         animate();
     }
 
+    let revealScrollDirection = "down";
+    let revealLastScrollY = window.scrollY;
+
+    const revealTarget = (target) => {
+        if (target.classList.contains("visible")) {
+            revealObserver.unobserve(target);
+            return;
+        }
+        target.classList.add("visible");
+        revealObserver.unobserve(target);
+    };
+
+    const revealVisibleTargets = () => {
+        if (revealScrollDirection !== "down") return;
+
+        document.querySelectorAll(".reveal:not(.visible)").forEach((target) => {
+            const rect = target.getBoundingClientRect();
+            const visibleHeight = Math.min(rect.bottom, window.innerHeight) - Math.max(rect.top, 0);
+            const visibleRatio = rect.height > 0 ? visibleHeight / rect.height : 0;
+            if (visibleRatio >= 0.08) revealTarget(target);
+        });
+    };
+
     const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-            if (entry.isIntersecting) entry.target.classList.add("visible");
+            if (entry.isIntersecting && revealScrollDirection === "down") revealTarget(entry.target);
         });
-    }, { threshold: 0.1 });
+    }, { threshold: 0.08 });
+
+    window.addEventListener("scroll", () => {
+        const currentScrollY = window.scrollY;
+        if (currentScrollY > revealLastScrollY) {
+            revealScrollDirection = "down";
+            revealVisibleTargets();
+        } else if (currentScrollY < revealLastScrollY) {
+            revealScrollDirection = "up";
+        }
+        revealLastScrollY = currentScrollY;
+    }, { passive: true });
 
     document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
@@ -136,4 +170,15 @@
             if (window.innerWidth >= 900) closeMobileMenu();
         });
     }
+
+    window.YSOpenVoiceAssistant = (summary) => {
+        if (typeof summary !== "string" || !summary.trim()) {
+            console.error("The section summary is required to open the AI Assistant.");
+            return;
+        }
+
+        const homepage = new URL("index.html", window.location.href);
+        homepage.searchParams.set("voiceSummary", summary);
+        window.location.assign(homepage.href);
+    };
 })();

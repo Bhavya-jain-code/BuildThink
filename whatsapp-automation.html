@@ -36,13 +36,14 @@
             "@context": "https://schema.org",
             "@graph": [
                 {
-                    "@type": "ProfessionalService",
+                    "@type": ["ProfessionalService", "Organization"],
                     "@id": "https://buildthinktechnology.com",
                     "name": "BuildThink Technology",
                     "alternateName": "BuildThink",
                     "legalName": "BuildThink Technology",
                     "url": "https://buildthinktechnology.com",
-                    "description": "BuildThink Technology provides web, Android and iOS mobile apps, custom software, and AI / MCP engineering for businesses in Jaipur, India and worldwide.",
+                    "description": "BuildThink Technology is a Jaipur, India engineering studio for web development, mobile apps, custom software, MCP integrations, WhatsApp automation, and AI search optimization. We provide clear scopes, direct WhatsApp consultation, maintainable engineering, and clear technical handover for startups and businesses worldwide.",
+                    "logo": "https://buildthinktechnology.com/logo.png",
                     "address": {
                         "@type": "PostalAddress",
                         "addressLocality": "Jaipur",
@@ -50,14 +51,35 @@
                         "addressCountry": "IN"
                     },
                     "areaServed": "Worldwide",
-                    "knowsAbout": ["Web development", "Android and iOS mobile app development", "Custom software", "WhatsApp Cloud API"]
+                    "knowsAbout": ["Web development", "Android and iOS mobile app development", "Custom software", "WhatsApp Cloud API"],
+                    "telephone": "+91 7790860640",
+                    "contactPoint": {
+                        "@type": "ContactPoint",
+                        "contactType": "sales",
+                        "telephone": "+91 7790860640",
+                        "url": "https://wa.me/917790860640",
+                        "availableLanguage": ["English", "Hinglish"]
+                    }
+                },
+                {
+                    "@type": "WebPage",
+                    "@id": "https://buildthinktechnology.com/whatsapp-automation.html#webpage",
+                    "url": "https://buildthinktechnology.com/whatsapp-automation.html",
+                    "name": "WhatsApp Business Cloud API & AI Chatbot Automation",
+                    "speakable": {
+                        "@type": "SpeakableSpecification",
+                        "cssSelector": [".direct-answer"]
+                    },
+                    "mainEntity": {
+                        "@id": "https://buildthinktechnology.com/whatsapp-automation.html#service"
+                    }
                 },
                 {
                     "@type": "Service",
                     "@id": "https://buildthinktechnology.com/whatsapp-automation.html#service",
                     "name": "WhatsApp Business Cloud API and AI Chatbot Automation",
                     "serviceType": "WhatsApp Business Cloud API, chatbot, webhook, and CRM automation",
-                    "description": "BuildThink Technology automates WhatsApp Cloud API leads with chatbots, webhooks and CRM integrations for businesses in Jaipur, India and worldwide.",
+                    "description": "BuildThink Technology automates WhatsApp Cloud API leads with chatbots, webhooks, CRM integrations, and human handoffs for businesses in Jaipur, India and worldwide. The scoped workflow captures useful context, routes requests, keeps follow-up visible to the right team, and provides clear technical handover.",
                     "provider": {
                         "@id": "https://buildthinktechnology.com"
                     },
@@ -116,10 +138,6 @@
                 <img src="logo.png" alt="BuildThink logo" />
                 <span class="brand-name" data-ys-no-translate>Build<span>Think</span></span>
             </a>
-            <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button"
-                aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-                <span aria-hidden="true">☰</span>
-            </button>
             <nav aria-label="Main navigation">
                 <a href="index.html#services">Services</a>
                 <a href="index.html#solutions">Solutions</a>
@@ -138,6 +156,10 @@
                     data-ys-lang-switcher>
                     <button type="button" data-ys-lang-toggle aria-label="Switch to Hinglish">Hinglish</button>
                 </div>
+                <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button"
+                    aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <span aria-hidden="true">☰</span>
+                </button>
             </div>
         </div>
         <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
@@ -157,11 +179,11 @@
     </header>
 
     <main>
-        <section class="hero">
+        <section class="hero" data-voice-key="whatsapp-hero">
             <div class="container reveal visible">
                 <span class="eyebrow">WhatsApp Automation, Web & Mobile Apps · Jaipur, India · Global Delivery</span>
                 <h1>WhatsApp Business Cloud API & AI Chatbot Automation Services</h1>
-                <p class="hero-desc">Connect customer conversations to the systems your team uses. BuildThink builds
+                <p class="hero-desc direct-answer">Connect customer conversations to the systems your team uses. BuildThink builds
                     WhatsApp Cloud API integrations, webhook workflows, lead qualification, CRM updates, and
                     AI-assisted support with clear human handoffs.</p>
                 <div class="hero-actions">
@@ -172,7 +194,7 @@
             </div>
         </section>
 
-        <section id="workflow">
+        <section id="workflow" data-voice-key="whatsapp-workflow">
             <div class="container reveal">
                 <span class="sec-label">Webhook workflow</span>
                 <h2 class="sec-title">A lead journey your team can follow.</h2>
@@ -194,7 +216,7 @@
             </div>
         </section>
 
-        <section id="capabilities">
+        <section id="capabilities" data-voice-key="whatsapp-capabilities">
             <div class="container reveal">
                 <span class="sec-label">WhatsApp automation services</span>
                 <h2 class="sec-title">Move beyond a disconnected inbox.</h2>
@@ -223,7 +245,7 @@
             </div>
         </section>
 
-        <section id="integration">
+        <section id="integration" data-voice-key="whatsapp-integrations">
             <div class="container reveal">
                 <span class="sec-label">Reliable integrations</span>
                 <h2 class="sec-title">Designed for the systems around your conversations.</h2>
@@ -252,7 +274,7 @@
             </div>
         </section>
 
-        <section id="delivery">
+        <section id="delivery" data-voice-key="whatsapp-delivery">
             <div class="container reveal">
                 <span class="sec-label">Implementation approach</span>
                 <h2 class="sec-title">A structured path to production.</h2>
@@ -277,7 +299,7 @@
             </div>
         </section>
 
-        <section id="whatsapp-faq">
+        <section id="whatsapp-faq" data-voice-key="whatsapp-faq">
             <div class="container reveal">
                 <span class="sec-label">WhatsApp automation FAQ</span>
                 <h2 class="sec-title">Questions about WhatsApp integrations.</h2>
@@ -307,7 +329,7 @@
             </div>
         </section>
 
-        <section>
+        <section data-voice-key="whatsapp-cta">
             <div class="container reveal">
                 <div class="cta-panel">
                     <div>
